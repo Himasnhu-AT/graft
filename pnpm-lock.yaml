@@ -21,8 +21,8 @@ importers:
         specifier: ^4.0.3
         version: 4.0.3
       openai:
-        specifier: ^7.8.0
-        version: 7.63.0(undici@6.29.1)
+        specifier: ^7.74.1
+        version: 7.74.1(undici@6.29.1)
       tree-sitter-wasm:
         specifier: ^2.0.4
         version: 2.0.4
@@ -417,8 +417,8 @@ packages:
     engines: {node: ^20.17.0 || >=22.9.0}
     hasBin: true
 
-  openai@7.63.0:
-    resolution: {integrity: sha512-bTRCHcdcYHu9k+2+jjPuzWTNaCORLBCNLrYkTFGmotQIec2D/lIWWMZ6uc9AIazc0MA4lYw62xpdcjUMjt98xg==}
+  openai@7.74.1:
+    resolution: {integrity: sha512-2XXU2YPPmhc9MxX6C9qmQa7WjhbTRjh3Ix1j70Etcng51iwXu3G85NT5xLgfQq+vugkn4MZd66T0kUA8cgdxFA==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@aws-sdk/credential-provider-node': '>=3.972.0 <4'
@@ -848,7 +848,7 @@ snapshots:
     dependencies:
       abbrev: 4.0.0
 
-  openai@7.63.0(undici@6.29.1):
+  openai@7.74.1(undici@6.29.1):
     optionalDependencies:
       undici: 6.29.1
 
