@@ -24,8 +24,8 @@ importers:
         specifier: ^7.8.0
         version: 7.63.0(undici@6.29.1)
       tree-sitter-wasm:
-        specifier: ^2.0.4
-        version: 2.0.4
+        specifier: ^2.0.5
+        version: 2.0.5
       vscode-jsonrpc:
         specifier: ^8.2.1
         version: 8.2.1
@@ -551,8 +551,8 @@ packages:
       tree-sitter:
         optional: true
 
-  tree-sitter-wasm@2.0.4:
-    resolution: {integrity: sha512-U83TRmp3oC3DtFA7bMka+o9jtOjZDZpW5/Y5oLzVtSzkcBllQWaYwtQIeTh14aRzZ7feTweBMSFk8NAqwQWmkg==}
+  tree-sitter-wasm@2.0.5:
+    resolution: {integrity: sha512-aBpAQT6mm1ARdBq8sD2ynKk01GPDwmq7F8sZsz5CbfVi8ucYFfAF/IkZlHyGMfa13LSnjvSERcWHWgQmrYO8Yg==}
 
   tree-sitter@0.21.1:
     resolution: {integrity: sha512-7dxoA6kYvtgWw80265MyqJlkRl4yawIjO7S5MigytjELkX43fV2WsAXzsNfO7sBpPPCF5Gp0+XzHk0DwLCq3xQ==}
@@ -943,7 +943,7 @@ snapshots:
     optionalDependencies:
       tree-sitter: 0.21.1
 
-  tree-sitter-wasm@2.0.4: {}
+  tree-sitter-wasm@2.0.5: {}
 
   tree-sitter@0.21.1:
     dependencies:
