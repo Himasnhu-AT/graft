@@ -76,8 +76,8 @@ importers:
         specifier: npm:@davisvaughan/tree-sitter-r@^1.3.0
         version: '@davisvaughan/tree-sitter-r@1.3.0(tree-sitter@0.21.1)'
       tree-sitter-swift:
-        specifier: ^0.7.1
-        version: 0.7.1(tree-sitter@0.21.1)
+        specifier: ^0.7.6
+        version: 0.7.6(tree-sitter@0.21.1)
       tree-sitter-typescript:
         specifier: ^0.23.2
         version: 0.23.2(tree-sitter@0.21.1)
@@ -369,9 +369,6 @@ packages:
     resolution: {integrity: sha512-5BMULNob1vgFX6EjQw5izWDxrecWK9AM72rugNr0TFldMOi0fj6Jk+zeKIt0xGj4cEfQIJth4w3OKWOJ4f+AFw==}
     engines: {node: '>=0.10.0'}
 
-  isexe@2.0.0:
-    resolution: {integrity: sha512-RHxMLp9lnKHGHRng9QFhRCMbYAcVpn69smSGcq3f36xjgVVWThj4qqLbTLlq7Ssj8B+fIQ1EuCEGI2lKsyQeIw==}
-
   isexe@4.0.0:
     resolution: {integrity: sha512-FFUtZMpoZ8RqHS3XeXEmHWLA4thH+ZxCv2lOiPIn1Xc7CxrqhWzNSDzD+/chS/zbYezmiwWLdQC09JdQKmthOw==}
     engines: {node: '>=20'}
@@ -479,11 +476,6 @@ packages:
     resolution: {integrity: sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==}
     engines: {node: '>=12.0.0'}
 
-  tree-sitter-cli@0.23.2:
-    resolution: {integrity: sha512-kPPXprOqREX+C/FgUp2Qpt9jd0vSwn+hOgjzVv/7hapdoWpa+VeWId53rf4oNNd29ikheF12BYtGD/W90feMbA==}
-    engines: {node: '>=12.0.0'}
-    hasBin: true
-
   tree-sitter-go@0.23.4:
     resolution: {integrity: sha512-iQaHEs4yMa/hMo/ZCGqLfG61F0miinULU1fFh+GZreCRtKylFLtvn798ocCZjO2r/ungNZgAY1s1hPFyAwkc7w==}
     peerDependencies:
@@ -534,13 +526,12 @@ packages:
       tree_sitter:
         optional: true
 
-  tree-sitter-swift@0.7.1:
-    resolution: {integrity: sha512-pneKVTuGamaBsqqqfB9BvNQjktzh/0IVPR54jLB5Fq/JTDQwYHd0Wo6pVyZ5jAYpbztzq+rJ/rpL9ruxTmSoKw==}
+  tree-sitter-swift@0.7.6:
+    resolution: {integrity: sha512-WT0pOyLJkopMfrh0I7cea+of/GVLXN3apKWMPlyYEHt3M+6uaEcSu3X8RuU6DXDvr/tC+z+A30yP9tCIpmxr6w==}
     peerDependencies:
-      tree-sitter: ^0.22.1
-      tree_sitter: '*'
+      tree-sitter: ^0.22.1 || ^0.25.0
     peerDependenciesMeta:
-      tree_sitter:
+      tree-sitter:
         optional: true
 
   tree-sitter-typescript@0.23.2:
@@ -596,11 +587,6 @@ packages:
 
   web-tree-sitter@0.27.2:
     resolution: {integrity: sha512-ZRo86GKI4aOSBAqOrPmCtriExI3xIzu1sNw/V6v3b4QGxrEmO19FGwbMNdyhw3MJLAZIw0xAV0oSpqX361eAyQ==}
-
-  which@2.0.2:
-    resolution: {integrity: sha512-BLI3Tl1TW3Pvl70l3yq3Y64i+awpwXqsGBYWkkqMtnbXgrMD+yj7rhW0kuEDxzJaYXGjEW5ogapKNMEKNMjibA==}
-    engines: {node: '>= 8'}
-    hasBin: true
 
   which@6.0.1:
     resolution: {integrity: sha512-oGLe46MIrCRqX7ytPUf66EAYvdeMIZYn3WaocqqKZAxrBpkqHfL/qvTyJ/bTk5+AqHCjXmrv3CEWgy368zhRUg==}
@@ -803,8 +789,6 @@ snapshots:
 
   is-extendable@0.1.1: {}
 
-  isexe@2.0.0: {}
-
   isexe@4.0.0: {}
 
   js-yaml@3.15.2:
@@ -885,8 +869,6 @@ snapshots:
       fdir: 6.5.0(picomatch@4.0.7)
       picomatch: 4.0.7
 
-  tree-sitter-cli@0.23.2: {}
-
   tree-sitter-go@0.23.4(tree-sitter@0.21.1):
     dependencies:
       node-addon-api: 8.9.2
@@ -927,13 +909,12 @@ snapshots:
       node-gyp-build: 4.8.4
       tree-sitter: 0.21.1
 
-  tree-sitter-swift@0.7.1(tree-sitter@0.21.1):
+  tree-sitter-swift@0.7.6(tree-sitter@0.21.1):
     dependencies:
       node-addon-api: 8.9.2
       node-gyp-build: 4.8.4
+    optionalDependencies:
       tree-sitter: 0.21.1
-      tree-sitter-cli: 0.23.2
-      which: 2.0.2
 
   tree-sitter-typescript@0.23.2(tree-sitter@0.21.1):
     dependencies:
@@ -978,10 +959,6 @@ snapshots:
   web-tree-sitter@0.22.2: {}
 
   web-tree-sitter@0.27.2: {}
-
-  which@2.0.2:
-    dependencies:
-      isexe: 2.0.0
 
   which@6.0.1:
     dependencies:
